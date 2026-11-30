@@ -34,6 +34,12 @@ O projeto considera duas alternativas:
 
 A comparação considera custos, escalabilidade, disponibilidade e segurança.
 
+## Gerenciamento do Projeto
+
+O planejamento e acompanhamento das atividades foram realizados pelo Trello.
+
+[ Acessar quadro do Trello ](COLE_AQUI_O_LINK_DO_TRELLO)
+
 ## Documentação
 
 A documentação completa apresenta a descrição das soluções propostas, os diagramas de arquitetura, o funcionamento dos componentes e as justificativas técnicas.
