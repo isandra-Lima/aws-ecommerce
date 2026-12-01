@@ -38,7 +38,7 @@ A comparação considera custos, escalabilidade, disponibilidade e segurança.
 
 O planejamento e acompanhamento das atividades foram realizados pelo Trello.
 
-[ Acessar quadro do Trello ](COLE_AQUI_O_LINK_DO_TRELLO)
+[ Acessar quadro do Trello ](https://trello.com/b/DkMOa8WD/projeto-aws-arquitetura-de-e-commerce)
 
 ## Documentação
 
